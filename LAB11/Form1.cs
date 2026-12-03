@@ -18,7 +18,7 @@ namespace LAB11
             this.StartPosition = FormStartPosition.CenterScreen;
 
             Panel panelTop = new Panel();
-            panelTop.Height = 65;
+            panelTop.Height = 80;
             panelTop.Dock = DockStyle.Top;
             panelTop.BackColor = Color.Pink;
 
